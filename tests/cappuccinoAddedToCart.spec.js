@@ -1,5 +1,7 @@
 import { test, expect } from '@playwright/test';
 
+const cappuccinoItem = page.getByLabel('Cappuccino');
+
 test('Cappuccino correctly added to the Cart', async ({ page }) => {
   await page.goto('https://coffee-cart.app/');
   await page.getByTestId('Cappuccino').click();
